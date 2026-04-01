@@ -20,7 +20,6 @@ class xyz implements efg {
     return "meth1 from interface";
   }
 }
-
 const y = new xyz();
 console.log(y.meth1());
 console.log(y.meth2());
